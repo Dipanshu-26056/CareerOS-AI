@@ -1,0 +1,18 @@
+{
+  "name": "careeros-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CareerOS AI — MERN + AI Internship Marketplace with Trust Verification, Dual Assessment Engine, and Skill Passport",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "test": "npm --prefix server test && npm --prefix client test",
+    "seed": "npm --prefix server run seed",
+    "lint": "npm --prefix server run typecheck && npm --prefix client run typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

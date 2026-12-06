@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #111827;
+    background-color: #f7f8f9;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply bg-white border border-[#E2E5E9] rounded-lg shadow-[0_1px_2px_rgba(16,24,40,0.04)];
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-[#0F4C5C] px-4 py-2 text-sm font-medium text-white hover:bg-[#0B3A47] focus:outline-none focus:ring-2 focus:ring-[#0F4C5C]/30 disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-white border border-[#D0D5DD] px-4 py-2 text-sm font-medium text-[#1F2937] hover:bg-[#F9FAFB] focus:outline-none focus:ring-2 focus:ring-[#0F4C5C]/20 disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-[#B91C1C] px-4 py-2 text-sm font-medium text-white hover:bg-[#991B1B] focus:outline-none focus:ring-2 focus:ring-red-500/30 disabled:opacity-50 transition-colors;
+  }
+  .input-field {
+    @apply w-full rounded-md border border-[#D0D5DD] bg-white px-3 py-2 text-sm text-[#111827] placeholder:text-[#6B7280] focus:border-[#0F4C5C] focus:outline-none focus:ring-2 focus:ring-[#0F4C5C]/15;
+  }
+}
